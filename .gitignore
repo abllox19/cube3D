@@ -1,0 +1,16 @@
+# Build artifacts
+obj/
+*.o
+*.a
+Cub3D
+Cub3D_test
+
+# minilibX build output
+minilibx-linux/obj/
+minilibx-linux/libmlx.a
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
