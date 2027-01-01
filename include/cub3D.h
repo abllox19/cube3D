@@ -23,7 +23,6 @@
 # include <unistd.h>
 # include <math.h>
 # include "../minilibx-linux/mlx.h"
-# include "../minilibx-linux/mlx_int.h"
 # include "../libft/libft.h"
 
 /*      test        */
